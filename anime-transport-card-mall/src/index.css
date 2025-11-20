@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+
+.btn {
+  @apply px-4 py-2 rounded-xl text-white transition-transform active:scale-95;
+}
+.btn-primary {
+  @apply bg-gradient-to-r from-pink-500 to-purple-500 shadow-card;
+}
+.btn-sky {
+  @apply bg-sky-500;
+}
+.card {
+  @apply bg-white rounded-xl shadow-card;
+}
+.title {
+  @apply text-2xl font-bold text-purple-500;
+}
+.subtitle {
+  @apply text-sm text-gray-900;
+}
+.badge {
+  @apply inline-block px-2 py-1 rounded-xl bg-sky-100 text-sky-500;
+}

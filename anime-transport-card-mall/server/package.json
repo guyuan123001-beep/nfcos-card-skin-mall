@@ -1,0 +1,14 @@
+{
+  "name": "anime-transport-card-mall-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "stripe": "^16.0.0"
+  }
+}
